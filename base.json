@@ -8,11 +8,56 @@
   "seo": {
    "titleSeparator": "—"
   },
-  "orderApiUrl": "",
-  "crmUrl": "",
+  "orderApiUrl": "https://crm-public.be4huu.workers.dev/api/public/order",
+  "crmUrl": "https://crm.be4huu.workers.dev",
   "reading": {},
   "business": {},
-  "checkout": {},
+  "checkout": {
+   "delivery": [
+    {
+     "id": "np-branch",
+     "type": "np_branch",
+     "label": "Нова Пошта — відділення",
+     "note": "Вартість — за тарифами перевізника",
+     "enabled": true
+    },
+    {
+     "id": "np-postomat",
+     "type": "np_postomat",
+     "label": "Нова Пошта — поштомат",
+     "note": "",
+     "enabled": true
+    },
+    {
+     "id": "np-courier",
+     "type": "np_courier",
+     "label": "Кур'єр Нової Пошти",
+     "note": "Доставка за адресою",
+     "enabled": true
+    },
+    {
+     "id": "pickup",
+     "type": "pickup",
+     "label": "Самовивіз",
+     "note": "",
+     "enabled": false
+    }
+   ],
+   "payment": [
+    {
+     "id": "cod",
+     "label": "Накладений платіж",
+     "note": "Оплата при отриманні, комісія — за тарифами перевізника",
+     "enabled": true
+    },
+    {
+     "id": "card",
+     "label": "Передоплата на карту",
+     "note": "Реквізити надішлемо після підтвердження замовлення",
+     "enabled": true
+    }
+   ]
+  },
   "texts": {
    "home": "Головна",
    "catalog": "Каталог",
@@ -2626,19 +2671,19 @@
   {
    "id": "START-P1",
    "slug": "pryklad-tovaru-bilyi",
-   "title": "Приклад товару, білий",
+   "title": "ТЕСТ Футболка біла",
    "status": "published",
-   "sku": "",
-   "model": "MODEL-1",
+   "sku": "TEST-FUTB-W",
+   "model": "TEST-FUTB",
    "color": "Білий",
    "brand": "",
    "condition": "",
    "gender": "Унісекс",
    "age": "Дорослі",
    "season": "",
-   "material": "",
+   "material": "100% бавовна",
    "care": "",
-   "price": 100,
+   "price": 400,
    "compareAt": null,
    "variants": [
     {
@@ -2652,7 +2697,7 @@
     {
      "id": "s2",
      "name": "M",
-     "price": null,
+     "price": 450,
      "sku": "",
      "crmId": "",
      "inStock": true
@@ -2674,7 +2719,7 @@
    "active": true,
    "inStock": true,
    "crmId": "",
-   "updated": "2026-12-26T20:04:27.505Z",
+   "updated": "2026-12-26T20:05:45.137Z",
    "published": "2026-12-26T20:04:27.505Z",
    "deleted": null,
    "category": "START-C1"
@@ -2682,10 +2727,10 @@
   {
    "id": "START-P2",
    "slug": "pryklad-tovaru-chornyi",
-   "title": "Приклад товару, чорний",
+   "title": "ТЕСТ Футболка чорна",
    "status": "published",
-   "sku": "",
-   "model": "MODEL-1",
+   "sku": "TEST-FUTB-B",
+   "model": "TEST-FUTB",
    "color": "Чорний",
    "brand": "",
    "condition": "",
@@ -2694,7 +2739,7 @@
    "season": "",
    "material": "",
    "care": "",
-   "price": 100,
+   "price": 400,
    "compareAt": null,
    "variants": [
     {
@@ -2730,7 +2775,7 @@
    "active": true,
    "inStock": true,
    "crmId": "",
-   "updated": "2026-12-26T20:04:27.505Z",
+   "updated": "2026-12-26T20:05:45.137Z",
    "published": "2026-12-26T20:04:27.505Z",
    "deleted": null,
    "category": "START-C1"
