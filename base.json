@@ -2691,24 +2691,39 @@
      "name": "S",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "TEST-FUTB-W-S",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "ТЕСТ Футболка біла, розмір S",
+      "price_minor": 40000
+     }
     },
     {
      "id": "s2",
      "name": "M",
      "price": 450,
      "sku": "",
-     "crmId": "",
-     "inStock": true
+     "crmId": "TEST-FUTB-W-M",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "ТЕСТ Футболка біла, розмір M",
+      "price_minor": 45000
+     }
     },
     {
      "id": "s3",
      "name": "L",
      "price": null,
      "sku": "",
-     "crmId": "",
-     "inStock": false
+     "crmId": "TEST-FUTB-W-L",
+     "inStock": false,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "ТЕСТ Футболка біла, розмір L",
+      "price_minor": 40000
+     }
     }
    ],
    "size_chart": "",
@@ -2719,7 +2734,7 @@
    "active": true,
    "inStock": true,
    "crmId": "",
-   "updated": "2026-12-26T20:05:45.137Z",
+   "updated": "2026-12-26T20:11:23.529Z",
    "published": "2026-12-26T20:04:27.505Z",
    "deleted": null,
    "category": "START-C1"

@@ -1,5 +1,60 @@
 [
  {
+  "at": "2026-12-26T20:11:23.530Z",
+  "data": {
+   "slug": "pryklad-tovaru-bilyi",
+   "title": "ТЕСТ Футболка біла",
+   "sku": "TEST-FUTB-W",
+   "model": "TEST-FUTB",
+   "color": "Білий",
+   "brand": "",
+   "condition": "",
+   "gender": "Унісекс",
+   "age": "Дорослі",
+   "season": "",
+   "material": "100% бавовна",
+   "care": "",
+   "price": 400,
+   "compareAt": null,
+   "variants": [
+    {
+     "id": "s1",
+     "name": "S",
+     "price": null,
+     "sku": "",
+     "crmId": "TEST-FUTB-W-S",
+     "inStock": true
+    },
+    {
+     "id": "s2",
+     "name": "M",
+     "price": 450,
+     "sku": "",
+     "crmId": "TEST-FUTB-W-M",
+     "inStock": true
+    },
+    {
+     "id": "s3",
+     "name": "L",
+     "price": null,
+     "sku": "",
+     "crmId": "TEST-FUTB-W-L",
+     "inStock": false
+    }
+   ],
+   "size_chart": "",
+   "currency": "UAH",
+   "description": "Це приклад: він показує, як виглядає товар на сайті. Замініть назву, ціну, розміри, опис і фото своїми або видаліть товар.",
+   "image": null,
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "START-C1"
+  },
+  "note": "склад CRM"
+ },
+ {
   "at": "2026-12-26T20:05:45.138Z",
   "data": {
    "slug": "pryklad-tovaru-bilyi",
