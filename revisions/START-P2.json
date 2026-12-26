@@ -1,5 +1,60 @@
 [
  {
+  "at": "2026-12-26T20:11:28.954Z",
+  "data": {
+   "slug": "pryklad-tovaru-chornyi",
+   "title": "ТЕСТ Футболка чорна",
+   "sku": "TEST-FUTB-B",
+   "model": "TEST-FUTB",
+   "color": "Чорний",
+   "brand": "",
+   "condition": "",
+   "gender": "Унісекс",
+   "age": "Дорослі",
+   "season": "",
+   "material": "",
+   "care": "",
+   "price": 400,
+   "compareAt": null,
+   "variants": [
+    {
+     "id": "s1",
+     "name": "S",
+     "price": null,
+     "sku": "",
+     "crmId": "TEST-FUTB-B-S",
+     "inStock": true
+    },
+    {
+     "id": "s2",
+     "name": "M",
+     "price": null,
+     "sku": "",
+     "crmId": "TEST-FUTB-B-M",
+     "inStock": true
+    },
+    {
+     "id": "s3",
+     "name": "L",
+     "price": null,
+     "sku": "",
+     "crmId": "TEST-FUTB-B-L",
+     "inStock": true
+    }
+   ],
+   "size_chart": "",
+   "currency": "UAH",
+   "description": "Це приклад: він показує, як виглядає товар на сайті. Замініть назву, ціну, розміри, опис і фото своїми або видаліть товар.",
+   "image": null,
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "START-C1"
+  },
+  "note": "склад CRM"
+ },
+ {
   "at": "2026-12-26T20:05:45.138Z",
   "data": {
    "slug": "pryklad-tovaru-chornyi",
