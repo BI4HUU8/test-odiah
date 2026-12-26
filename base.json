@@ -56,7 +56,8 @@
      "note": "Реквізити надішлемо після підтвердження замовлення",
      "enabled": true
     }
-   ]
+   ],
+   "paymentDefault": "cod"
   },
   "texts": {
    "home": "Головна",
@@ -186,7 +187,8 @@
    "area": "Де працюємо",
    "stock": "Наявність",
    "stockYes": "є",
-   "stockNo": "немає"
+   "stockNo": "немає",
+   "surnameLabel": "Прізвище"
   }
  },
  "collections": [
