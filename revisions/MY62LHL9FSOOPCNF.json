@@ -1,0 +1,49 @@
+[
+ {
+  "at": "2026-12-27T16:36:08.621Z",
+  "data": {
+   "slug": "test-suknia-z-paketa",
+   "title": "ТЕСТ Сукня з пакета",
+   "sku": "TEST-N1",
+   "price": 640,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Тестовий товар наповнення.",
+   "image": "media/test-n1.webp",
+   "gallery": [
+    "media/test-n1-2.webp"
+   ],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY62LHL7NER7DY33",
+   "variants": [
+    {
+     "id": "s",
+     "name": "S",
+     "price": null,
+     "sku": "",
+     "crmId": "TEST-N1-S",
+     "inStock": true
+    },
+    {
+     "id": "m",
+     "name": "M",
+     "price": 690,
+     "sku": "",
+     "crmId": "TEST-N1-M",
+     "inStock": true
+    },
+    {
+     "id": "l",
+     "name": "L",
+     "price": null,
+     "sku": "",
+     "crmId": "TEST-N1-L",
+     "inStock": false
+    }
+   ]
+  },
+  "note": "наповнення: paket-test.zip"
+ }
+]

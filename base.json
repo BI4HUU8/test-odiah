@@ -188,7 +188,15 @@
    "stock": "Наявність",
    "stockYes": "є",
    "stockNo": "немає",
-   "surnameLabel": "Прізвище"
+   "surnameLabel": "Прізвище",
+   "searchLabel": "Пошук товарів",
+   "searchNone": "Нічого не знайдено. Спробуйте інше слово.",
+   "sortLabel": "Сортування",
+   "sortDefault": "Звичайний порядок",
+   "sortCheap": "Спочатку дешевші",
+   "sortDear": "Спочатку дорожчі",
+   "commentLabel": "Примітка до замовлення",
+   "commentExample": "Колір, принт чи інше побажання"
   }
  },
  "collections": [
@@ -919,6 +927,60 @@
       "2",
       "3",
       "4"
+     ]
+    },
+    {
+     "slug": "size",
+     "label": "Розмір фото",
+     "type": "select",
+     "options": [
+      [
+       "",
+       "За кількістю колонок"
+      ],
+      [
+       "s",
+       "Дрібні"
+      ],
+      [
+       "m",
+       "Середні"
+      ],
+      [
+       "l",
+       "Великі"
+      ],
+      [
+       "full",
+       "На всю ширину"
+      ]
+     ]
+    },
+    {
+     "slug": "ratio",
+     "label": "Форма фото",
+     "type": "select",
+     "options": [
+      [
+       "",
+       "Горизонтальні, 4:3"
+      ],
+      [
+       "1x1",
+       "Квадратні"
+      ],
+      [
+       "4x5",
+       "Вертикальні, 4:5"
+      ],
+      [
+       "16x9",
+       "Широкі, 16:9"
+      ],
+      [
+       "auto",
+       "Як саме фото"
+      ]
      ]
     },
     {
@@ -2841,6 +2903,106 @@
    "published": "2026-12-26T20:04:27.505Z",
    "deleted": null,
    "category": "START-C1"
+  },
+  {
+   "id": "MY62LHL9FSOOPCNF",
+   "slug": "test-suknia-z-paketa",
+   "title": "ТЕСТ Сукня з пакета",
+   "status": "published",
+   "sku": "TEST-N1",
+   "price": 640,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "Тестовий товар наповнення.",
+   "image": "media/test-n1.webp",
+   "gallery": [
+    "media/test-n1-2.webp"
+   ],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY62LHL7NER7DY33",
+   "created": "2026-12-27T16:36:08.397Z",
+   "updated": "2026-12-27T16:36:08.397Z",
+   "published": "2026-12-27T16:36:08.397Z",
+   "deleted": null,
+   "variants": [
+    {
+     "id": "s",
+     "name": "S",
+     "price": null,
+     "sku": "",
+     "crmId": "TEST-N1-S",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "ТЕСТ Сукня з пакета, розмір S",
+      "price_minor": 64000
+     }
+    },
+    {
+     "id": "m",
+     "name": "M",
+     "price": 690,
+     "sku": "",
+     "crmId": "TEST-N1-M",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "ТЕСТ Сукня з пакета, розмір M",
+      "price_minor": 69000
+     }
+    },
+    {
+     "id": "l",
+     "name": "L",
+     "price": null,
+     "sku": "",
+     "crmId": "TEST-N1-L",
+     "inStock": false,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "ТЕСТ Сукня з пакета, розмір L",
+      "price_minor": 64000
+     }
+    }
+   ]
+  },
+  {
+   "id": "MY62LHLA978UFV5D",
+   "slug": "test-shapka-z-paketa",
+   "title": "ТЕСТ Шапка з пакета",
+   "status": "published",
+   "sku": "TEST-N2",
+   "price": 210,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "",
+   "image": "media/test-shapka.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY62LHL7LZC6NH6A",
+   "created": "2026-12-27T16:36:08.397Z",
+   "updated": "2026-12-27T16:36:08.397Z",
+   "published": "2026-12-27T16:36:08.397Z",
+   "deleted": null,
+   "variants": [
+    {
+     "id": "m",
+     "name": "M",
+     "price": null,
+     "sku": "",
+     "crmId": "TEST-N2-M",
+     "inStock": true,
+     "crmLinked": true,
+     "crmSeen": {
+      "name": "ТЕСТ Шапка з пакета, розмір M",
+      "price_minor": 21000
+     }
+    }
+   ]
   }
  ],
  "categories": [
@@ -2855,6 +3017,32 @@
    "published": "2026-12-26T20:04:27.505Z",
    "deleted": null,
    "size_chart": "Розмір | Груди, см | Талія, см | Стегна, см\nS | 84–88 | 66–70 | 92–96\nM | 88–92 | 70–74 | 96–100\nL | 92–96 | 74–78 | 100–104"
+  },
+  {
+   "id": "MY62LHL7LZC6NH6A",
+   "slug": "test-shapky",
+   "title": "ТЕСТ Шапки",
+   "status": "published",
+   "description": "Тестова категорія наповнення.",
+   "image": "media/test-shapka.webp",
+   "created": "2026-12-27T16:36:08.395Z",
+   "updated": "2026-12-27T16:36:08.395Z",
+   "published": "2026-12-27T16:36:08.395Z",
+   "deleted": null,
+   "size_chart": "Розмір | Обхват, см\nM | 56"
+  },
+  {
+   "id": "MY62LHL7NER7DY33",
+   "slug": "test-sukni",
+   "title": "ТЕСТ Сукні",
+   "status": "published",
+   "description": "Сукні на щодень і на свято.",
+   "image": "media/test-n1.webp",
+   "created": "2026-12-27T16:36:08.395Z",
+   "updated": "2026-12-27T16:36:08.395Z",
+   "published": "2026-12-27T16:36:08.395Z",
+   "deleted": null,
+   "size_chart": "Розмір | Груди, см | Талія, см | Стегна, см (орієнтовно)\nXS | 80–84 | 62–66 | 88–92\nS | 84–88 | 66–70 | 92–96\nM | 88–92 | 70–74 | 96–100\nL | 92–96 | 74–78 | 100–104\nXL | 96–102 | 78–84 | 104–110\nXXL | 102–108 | 84–90 | 110–116"
   }
  ],
  "menus": [
@@ -2903,6 +3091,18 @@
      "url": "/shop/category/pryklad-katehorii",
      "type": "collection",
      "classes": ""
+    },
+    {
+     "label": "ТЕСТ Шапки",
+     "url": "/shop/category/test-shapky",
+     "type": "collection",
+     "classes": ""
+    },
+    {
+     "label": "ТЕСТ Сукні",
+     "url": "/shop/category/test-sukni",
+     "type": "collection",
+     "classes": ""
     }
    ]
   },
@@ -2912,7 +3112,98 @@
    "items": []
   }
  ],
- "media": [],
+ "media": [
+  {
+   "id": "MY62LHL7OAKOY49G",
+   "filename": "test-shapka.jpg",
+   "alt": "",
+   "created": "2026-12-27T16:36:08.395Z",
+   "src": "media/test-shapka.webp",
+   "mime": "image/webp",
+   "size": 3764,
+   "width": 800,
+   "height": 1000,
+   "original": {
+    "width": 800,
+    "height": 1000,
+    "size": 8707
+   },
+   "sizes": {
+    "md": {
+     "src": "media/test-shapka-800.webp",
+     "width": 640,
+     "height": 800,
+     "size": 2854
+    },
+    "sm": {
+     "src": "media/test-shapka-300.webp",
+     "width": 240,
+     "height": 300,
+     "size": 1160
+    }
+   }
+  },
+  {
+   "id": "MY62LHL7D06JTJBX",
+   "filename": "TEST-N1-2.jpg",
+   "alt": "",
+   "created": "2026-12-27T16:36:08.395Z",
+   "src": "media/test-n1-2.webp",
+   "mime": "image/webp",
+   "size": 4086,
+   "width": 800,
+   "height": 1000,
+   "original": {
+    "width": 800,
+    "height": 1000,
+    "size": 9474
+   },
+   "sizes": {
+    "md": {
+     "src": "media/test-n1-2-800.webp",
+     "width": 640,
+     "height": 800,
+     "size": 3074
+    },
+    "sm": {
+     "src": "media/test-n1-2-300.webp",
+     "width": 240,
+     "height": 300,
+     "size": 1316
+    }
+   }
+  },
+  {
+   "id": "MY62LHL7CY0XF3JA",
+   "filename": "TEST-N1.jpg",
+   "alt": "",
+   "created": "2026-12-27T16:36:08.395Z",
+   "src": "media/test-n1.webp",
+   "mime": "image/webp",
+   "size": 3406,
+   "width": 800,
+   "height": 1000,
+   "original": {
+    "width": 800,
+    "height": 1000,
+    "size": 8141
+   },
+   "sizes": {
+    "md": {
+     "src": "media/test-n1-800.webp",
+     "width": 640,
+     "height": 800,
+     "size": 2564
+    },
+    "sm": {
+     "src": "media/test-n1-300.webp",
+     "width": 240,
+     "height": 300,
+     "size": 1130
+    }
+   }
+  }
+ ],
  "theme": {
   "brandLight": "",
   "brandDark": "",

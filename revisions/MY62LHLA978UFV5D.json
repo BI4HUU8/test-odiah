@@ -1,0 +1,31 @@
+[
+ {
+  "at": "2026-12-27T16:36:08.621Z",
+  "data": {
+   "slug": "test-shapka-z-paketa",
+   "title": "ТЕСТ Шапка з пакета",
+   "sku": "TEST-N2",
+   "price": 210,
+   "compareAt": null,
+   "currency": "UAH",
+   "description": "",
+   "image": "media/test-shapka.webp",
+   "gallery": [],
+   "active": true,
+   "inStock": true,
+   "crmId": "",
+   "category": "MY62LHL7LZC6NH6A",
+   "variants": [
+    {
+     "id": "m",
+     "name": "M",
+     "price": null,
+     "sku": "",
+     "crmId": "TEST-N2-M",
+     "inStock": true
+    }
+   ]
+  },
+  "note": "наповнення: paket-test.zip"
+ }
+]
