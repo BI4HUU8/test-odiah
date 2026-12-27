@@ -9,8 +9,12 @@
 ## Категорії каталогу
 
 - [Приклад категорії](/shop/category/pryklad-katehorii/)
+- [ТЕСТ Шапки](/shop/category/test-shapky/): Тестова категорія наповнення.
+- [ТЕСТ Сукні](/shop/category/test-sukni/): Сукні на щодень і на свято.
 
 ## Товари
 
 - [ТЕСТ Футболка біла](/shop/pryklad-tovaru-bilyi/): від ₴400, в наявності
 - [ТЕСТ Футболка чорна](/shop/pryklad-tovaru-chornyi/): ₴400, в наявності
+- [ТЕСТ Сукня з пакета](/shop/test-suknia-z-paketa/): від ₴640, в наявності
+- [ТЕСТ Шапка з пакета](/shop/test-shapka-z-paketa/): ₴210, в наявності
